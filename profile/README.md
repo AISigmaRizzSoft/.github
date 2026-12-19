@@ -21,8 +21,17 @@ A: Up to you.
 Q: What do you think about LLMs?<br>
 A: It's an industrial text processing parrot simulating a lazy generalist's thoughts.
 
+Q: Are you even real or are you just AI?<br>
+A: I'm alive to the best of my ability.
+
+Q: Do you support AI?<br>
+A: I mean I pay for Claude, if that counts.
+
 Q: Is AI art stealing?<br>
 A: I mean it negatively affects artists so yeah.
+
+Q: Are AI chatbots sentient?<br>
+A: About as sentient as autocomplete larping as an assistant.
 
 Q: Why do you use AI then?<br>
 A: Addicted to it, Anthropic's psyops work like a charm.
@@ -30,11 +39,23 @@ A: Addicted to it, Anthropic's psyops work like a charm.
 Q: Why is there gen-alpha slang in the name?<br>
 A: Words with no meaning are fun to use.
 
+Q: What inspired the logo?<br>
+A: YTPs
+
 Q: Do you know what you're doing?<br>
 A: Maybe.
 
 Q: How much money does this make?<br>
 A: Less than zero.
+
+Q: Then why do you do it?<br>
+A: To pass the time.
+
+Q: Are you high?<br>
+A: Unless they hid something in my food, no.
+
+Q: Are you insane?<br>
+A: Most likely, haven't been to a doctor in a while.
 
 Q: What should I do if I get a call from you?<br>
 A: It's scam, sicnorp it.
