@@ -1,5 +1,6 @@
-**State of the *AI art*** projects lie here.
-AI opponents prepare for heartbreak. We are the enemy.
+**State of the *AI art*** projects lie here.<br>
+AI opponents prepare for heartbreak. We are the enemy.<br>
+Not the most competent ones tho.
 
 ## We offer 
 <!-- air noises -->
@@ -26,11 +27,17 @@ A: I mean it negatively affects artists so yeah.
 Q: Why do you use AI then?<br>
 A: Addicted to it, Anthropic's psyops work like a charm.
 
+Q: Why is there gen-alpha slang in the name?<br>
+A: Words with no meaning are fun to use.
+
 Q: Do you know what you're doing?<br>
 A: Maybe.
 
 Q: How much money does this make?<br>
 A: Less than zero.
+
+Q: What should I do if I get a call from you?<br>
+A: It's scam, sicnorp it.
 
 Q: what is 5*13?<br>
 A: 65, totally didn't take me like 10 seconds to answer.
@@ -44,5 +51,3 @@ A: p = 0.49845 +- 1%
 Q: What year is it?<br>
 A: sqrt(e^iπ*(2042-67π))
 
-Q: What should I do if I get a call from you?<br>
-A: It's scam, sicnorp it.
